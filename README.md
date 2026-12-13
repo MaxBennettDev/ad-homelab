@@ -4,16 +4,16 @@ A small Windows domain built in VirtualBox to practise first-line support tasks:
 managing users, groups and passwords, and joining a client to a domain.
 
 ## Goal
-What I wanted to learn and why (service desk skills: account management,
-group access, domain-joined clients).
+To learn key service desk skills such as account management, group access, 
+domain-joined clients.
 
 ## Environment
 | Item | Detail |
 |------|--------|
 | Host | Windows 11 Home PC, 16 GB RAM |
-| Hypervisor | VirtualBox (version) |
-| Server VM | Windows Server (version), 2 vCPU, 4 GB RAM |
-| Client VM | Windows (version), 2 vCPU, 4 GB RAM |
+| Hypervisor | VirtualBox (version 7.2.22) |
+| Server VM | Windows Server 2025, 2 vCPU, 4 GB RAM |
+| Client VM | Windows 11, 2 vCPU, 4 GB RAM |
 | Domain | (e.g. lab.local) |
 | Network | VirtualBox Internal Network (+ NAT on server) |
 
@@ -26,7 +26,7 @@ group access, domain-joined clients).
 Screenshots are in `screenshots/`.
 
 ## Scenarios
-Real support-style tasks I carried out, with steps and how I verified them:
+Support-style tasks I carried out, with steps and how I verified them:
 - Password reset
 - Group membership change
 
