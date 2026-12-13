@@ -1,0 +1,23 @@
+# VM disks and snapshots
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.sav
+*.nvram
+VirtualBox VMs/
+
+# Installer images
+*.iso
+
+# Secrets
+*.key
+*.pem
+*.env
+passwords.txt
+credentials*
+
+# OS junk
+Thumbs.db
+.DS_Store
+Desktop.ini
