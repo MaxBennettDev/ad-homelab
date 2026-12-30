@@ -32,6 +32,7 @@ In Progress: DC01 promoted, DNS clean-up and client VM next.
 3. Installed the AD DS role, promoted to a domain controller, confirmed login as LAB\Administrator (LAB adapter and LAB NetBIOS names are unrelated)
 
 Screenshots are in `screenshots/`.
+
 PowerShell scripts used in the lab live in `scripts/`.
 
 ## Scenarios
