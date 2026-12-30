@@ -32,6 +32,7 @@ In Progress: DC01 promoted, DNS clean-up and client VM next.
 3. Installed the AD DS role, promoted to a domain controller, confirmed login as LAB\Administrator (LAB adapter and LAB NetBIOS names are unrelated)
 
 Screenshots are in `screenshots/`.
+PowerShell scripts used in the lab live in `scripts/`.
 
 ## Scenarios
 Support-style tasks I carried out, with steps and how I verified them:
@@ -40,9 +41,6 @@ Support-style tasks I carried out, with steps and how I verified them:
 Planned tasks:
 - Password reset
 - Group membership change
-
-## Scripts
-PowerShell scripts used in the lab live in `scripts/`.
 
 ## Problems I hit and how I fixed them
 ### 1. VirtualBox installer showed warning for missing Python dependencies
